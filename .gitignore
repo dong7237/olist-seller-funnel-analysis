@@ -1,0 +1,5 @@
+# 큰 원본 파일은 Kaggle에서 받아 data/raw/에 넣는다 (data/README.md 참고)
+data/raw/olist_orders_dataset.csv
+data/raw/olist_order_items_dataset.csv
+.ipynb_checkpoints/
+__pycache__/

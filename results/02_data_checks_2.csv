@@ -1,0 +1,4 @@
+﻿col,min_date,max_date
+mql.first_contact_date,2017-06-14 00:00:00,2018-05-31 00:00:00
+closed_deals.won_date,2017-12-05 02:00:00,2018-11-14 18:04:19
+orders.order_purchase_timestamp,2016-09-04 21:15:19,2018-10-17 17:30:18

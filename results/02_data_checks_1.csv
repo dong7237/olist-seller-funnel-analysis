@@ -1,0 +1,10 @@
+﻿check_item,value
+mql 중복 mql_id,0
+closed_deals 중복 mql_id,0
+closed_deals 중복 seller_id,0
+리드에 없는 계약 건수,0
+계약일 결측,0
+판매자 ID 결측,0
+유입 채널 결측(리드),60
+상품 수 신고값 결측(계약),773
+계약일 < 첫 연락일,1
