@@ -38,7 +38,7 @@ def statements(text):
 def main():
     OUT_DIR.mkdir(exist_ok=True)
     conn = connect()
-    for path in sorted(SQL_DIR.glob("0[2-9]_*.sql")):
+    for path in sorted(p for p in SQL_DIR.glob("*.sql") if not p.name.startswith("01_")):
         selects = [s for s in statements(path.read_text(encoding="utf-8")) if s.upper().startswith(("SELECT", "WITH"))]
         for i, stmt in enumerate(selects, 1):
             with conn.cursor() as cur:
